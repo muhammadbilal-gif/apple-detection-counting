@@ -1,0 +1,4 @@
+Experiment,Predicted_Total,MAE,RMSE,Bias
+Baseline,12629,6.211,8.123,1.039
+Augmented,12442,5.955,8.0,0.474
+Reduced Augmentation,13231,6.556,8.742,2.858

@@ -1,0 +1,15 @@
+{
+    "experiment": "Baseline YOLOv8n",
+    "model": "YOLOv8n",
+    "dataset": "MinneApple",
+    "epochs": 50,
+    "image_size": 640,
+    "batch_size": 4,
+    "device": "Apple M1 Pro MPS",
+    "training_time_hours": 0.496,
+    "precision": 0.846,
+    "recall": 0.757,
+    "mAP50": 0.838,
+    "mAP50_95": 0.418,
+    "best_weights": "/Users/macbook/Apple-Detection-Project/models/baseline/yolov8n_baseline/weights/best.pt"
+}
