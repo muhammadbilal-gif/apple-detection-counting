@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ultralytics output and label caches (rebuilt automatically)
+runs/
+notebooks/runs/
+*.cache
+
+# Streamlit secrets
+.streamlit/secrets.toml
