@@ -1,4 +1,5 @@
-path: /Users/macbook/Apple-Detection-Project/dataset/minneapple_yolo
+# No "path" key on purpose: Ultralytics then resolves the folders below
+# relative to this file, so the dataset works on every teammate's machine.
 train: images/train
 val: images/val
 test: images/test

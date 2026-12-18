@@ -2,7 +2,6 @@ import streamlit as st
 from ultralytics import YOLO
 from PIL import Image
 from pathlib import Path
-import numpy as np
 import pandas as pd
 import time
 
@@ -17,7 +16,8 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-PROJECT_DIR = Path.home() / "Apple-Detection-Project"
+# Repo root (one level above app/), so the app works wherever the repo is cloned
+PROJECT_DIR = Path(__file__).resolve().parent.parent
 
 MODEL_CONFIG = {
     "Baseline (640px)": {
@@ -298,8 +298,11 @@ def detect_apples(model, image, confidence, imgsz=640):
 
     start_time = time.perf_counter()
 
+    # Pass the PIL image itself. A plain numpy array is read as BGR by
+    # Ultralytics, so np.array(image) (which is RGB) swaps red and blue
+    # and the model misses most apples.
     results = model.predict(
-        source=np.array(image),
+        source=image,
         conf=confidence,
         imgsz=imgsz,
         verbose=False

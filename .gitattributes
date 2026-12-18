@@ -1,0 +1,3 @@
+# Store text files with LF line endings in the repo, whatever OS a teammate
+# commits from (Windows, macOS or Linux). Binary files are detected automatically.
+* text=auto
