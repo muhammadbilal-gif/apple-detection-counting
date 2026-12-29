@@ -1,6 +1,5 @@
 streamlit
 torch
-ultralytics
-opencv-python-headless
+ultralytics-opencv-headless
 pandas
 pillow
