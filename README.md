@@ -259,11 +259,9 @@ apple-detection-counting/
 ---
 
 ## Tech stack
-
 Python, PyTorch, Ultralytics YOLOv8, OpenCV, NumPy, Pandas, Matplotlib, Streamlit, Jupyter, Git and GitHub.
 
 ---
 
 ## License
-
 The MinneApple dataset is licensed under **CC BY-NC-SA 3.0** (per its dataset card). You must give attribution, you cannot use it commercially, and anything you share that builds on it must use the same license.
